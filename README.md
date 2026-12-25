@@ -98,7 +98,7 @@ Upcoming documentation includes:
 - Hardware photos ✅
 - Installation guide ✅
 - Required libraries ✅
-- LD2410C gate configuration
+- LD2410C gate configuration ✅
 - Demo GIF ✅
 - Project architecture  
 - Future improvements  
